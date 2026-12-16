@@ -192,12 +192,6 @@
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "detail": "https://zuida.xyz"
     },
-    "zuidazy.co": {
-      "_comment": "备用",
-      "name": "🎬最大点播",
-      "api": "https://zuidazy.me/api.php/provide/vod",
-      "detail": "https://zuidazy.co"
-    },
     "kuaichezy.com": {
       "_comment": "暂不支持搜索",
       "name": "🎬快车资源",
