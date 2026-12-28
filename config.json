@@ -177,11 +177,6 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "detail": "https://mtzy.me"
     },
-    "lovedan.net": {
-      "name": "🎬艾旦影视",
-      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
-      "detail": "https://lovedan.net"
-    },
     "yhzy.cc": {
       "_comment": " 403 Forbidden ",
       "name": "🎬樱花资源",
